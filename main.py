@@ -20,11 +20,14 @@ import os
 import sys
 from pathlib import Path
 
-# The entry: one sentence, English only, well under the 180-char gate.
+# The entry: one sentence, English only, within the 180-char gate
+# (178 chars; 180 bytes in UTF-8, so it passes either way it is counted).
+# "Stream" is the tempering move that keeps the yolk from scrambling,
+# and "every slurp" sells the texture a chef would judge first.
 ENTRY = (
     "Whisk a raw egg yolk with Kewpie mayo and grated garlic in the bowl, "
-    "then slowly pour in the hot broth and noodles — the packet turns "
-    "silky, creamy, and tonkotsu-rich."
+    "then slowly stream in the hot broth and noodles — every slurp turns "
+    "silky, creamy, glossy, and tonkotsu-rich."
 )
 
 MAX_CHARS = 180
